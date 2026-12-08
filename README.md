@@ -44,9 +44,9 @@
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Gold-RsC&theme=github_dark&hide_border=true)](https://git.io/streak-stats)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gold-RsC/Gold-RsC/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gold-RsC/Gold-RsC/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Gold-RsC/Gold-RsC/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Gold-RsC/Gold-RsC@output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Gold-RsC/Gold-RsC@output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://cdn.jsdelivr.net/gh/Gold-RsC/Gold-RsC@output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
